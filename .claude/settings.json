@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd.exe /c \"gh --version\")",
+      "Bash(powershell.exe -Command \"gh auth status\")"
+    ]
+  }
+}
